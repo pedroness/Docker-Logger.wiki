@@ -5,4 +5,4 @@ This project is intended to view and flip through the logs of your docker-contai
 # Build & Run
 
 1. `./build.sh`
-2. `./run.sh`
+2. `sudo ./run.sh`
